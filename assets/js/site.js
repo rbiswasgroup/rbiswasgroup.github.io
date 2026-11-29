@@ -251,7 +251,7 @@
     draw();
   };
   R["preprints"] = function (el) {
-    el.innerHTML = '<ol class="pubs">' + (window.PREPRINTS || []).map(function (p) { return pubHTML(p); }).join("") + "</ol>";
+    el.innerHTML = '<ol class="pubs">' + (window.PREPRINTS || []).map(function (p, i, a) { return pubHTML(p, "P" + (a.length - i)); }).join("") + "</ol>";
   };
   R["theses"] = function (el) {
     var T = window.THESES || { phd: [], masters: [] };
