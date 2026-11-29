@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COSMOS: Computational Spectroscopy and Molecular Simulation | Rajib Biswas Group, IIT Tirupati</title>
+<meta name="description" content="COSMOS (Computational Spectroscopy and Molecular Simulation), the Rajib Biswas Group at IIT Tirupati, uses theory and molecular simulation to study the structure, dynamics and vibrational spectroscopy of liquids, biomolecules and energy materials.">
+<meta name="author" content="Rajib Biswas">
+<meta property="og:title" content="COSMOS: Computational Spectroscopy and Molecular Simulation | Rajib Biswas Group, IIT Tirupati">
+<meta property="og:description" content="COSMOS (Computational Spectroscopy and Molecular Simulation), the Rajib Biswas Group at IIT Tirupati, uses theory and molecular simulation to study the structure, dynamics and vibrational spectroscopy of liquids, biomolecules and energy materials.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/og-image.png">
+<meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a2b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/img/favicon-64.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)})();</script>
+<link rel="preload" href="assets/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="data/news.js" defer></script>
+<script src="data/research.js" defer></script>
+<script src="data/people.js" defer></script>
+<script src="data/publications.js" defer></script>
+<script src="data/resources.js" defer></script>
+<script src="data/quotes.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <h1>We decode how molecules move, <span class="glow">one vibration at a time.</span></h1>
+      <p class="lede"><strong class="cosmos-inline">COSMOS</strong>, the Rajib Biswas Group at IIT Tirupati, uses theory, molecular simulation and machine learning to understand water, proteins and energy materials at the molecular scale, and to connect that picture to what experiments measure.</p>
+      <div class="actions"><a class="btn btn-primary" href="research.html">Explore our research</a><a class="btn btn-ghost" href="join.html">Join the group</a></div>
+    </div>
+    <div class="mol-card" id="mol-card" aria-live="polite"><p class="mode"></p><p class="what"></p></div>
+  </div>
+  <figure class="spectrum" id="spectrum">
+    <div class="modes" id="modes" role="group" aria-label="Show a vibration"></div>
+    <figcaption>A schematic infrared spectrum of liquid water. Move across it, or pick a band, to see the motion behind each peak.</figcaption>
+  </figure>
+  <div class="stats" data-render="stats"></div>
+</div></section>
+
+<section class="quote-band" aria-label="Quotation"><div class="wrap" data-render="quote"></div></section>
+
+<section class="section"><div class="wrap split">
+  <div>
+    <div class="section-head"><h2>Recent achievements</h2></div>
+    <div data-render="highlights" data-count="5"></div>
+  </div>
+  <div>
+    <div class="section-head"><h2>News</h2><a class="more" href="news.html">All news</a></div>
+    <div data-render="news-latest" data-count="6" data-skip-highlights></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section-head"><div><h2>Research</h2><p>We combine statistical mechanics, molecular dynamics, quantum chemistry and machine learning to answer questions across chemistry, physics and biology.</p></div><a class="more" href="research.html">Research in detail</a></div>
+  <div data-render="research-teaser"></div>
+</div></section>
+
+<section class="section"><div class="wrap team-teaser">
+  <img class="photo" src="assets/img/gallery/group-current.webp" alt="The group with Dr. Rajib Biswas, November 2026" loading="lazy">
+  <div>
+    <h2>The group</h2>
+    <div data-render="faces"></div>
+    <p class="prose" style="color:var(--ink-2)">Doctoral and Master's researchers with backgrounds in chemistry, biochemistry and nanoscience. Our alumni have gone on to postdoctoral and doctoral positions at Texas Tech, Syracuse, Johns Hopkins and IIT Delhi.</p>
+    <div class="actions"><a class="btn btn-ghost" href="people.html">Meet the people</a></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section-head"><h2>Latest publications</h2><a class="more" href="publications.html">All publications</a></div>
+  <div data-render="pubs-recent" data-count="4"></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section-head"><h2>Software, books and tutorials</h2><a class="more" href="resources.html">See everything</a></div>
+  <div data-render="resources-teaser"></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="callout"><div><h2>Interested in joining us?</h2><p>We look for curious students with an interest in physical chemistry, statistical mechanics and programming. Ph.D. admissions run twice a year through IIT Tirupati.</p></div><a class="btn btn-primary" href="join.html">See open positions</a></div>
+</div></section>
+</main>
+<script src="assets/js/spectrum.js" defer></script>
+</body>
+</html>
