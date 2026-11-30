@@ -34,10 +34,10 @@ window.ALBUMS = [
     ["g20", "Albin's thesis defence. Congratulations, Albin!"] ] },
   { title: "SMCB-2024", where: "Statistical Mechanics in Chemistry and Biology", when: "17–19 December 2024", photos: [
     ["g21", "SMCB-2024 valedictory session"],
-    ["g53", "Albin receiving his presentation award at SMCB-2024"],
-    ["g54", "Pankaj receiving his poster award at SMCB-2024"],
-    ["g55", "Dr. Rajib Biswas speaking at SMCB-2024"],
-    ["g56", "Discussions during a session at SMCB-2024"],
+    ["g53", "Albin receiving his award at SMCB-2024"],
+    ["g54", "Pankaj receiving his award at SMCB-2024"],
+    ["g55", "Dr. Rajib Biswas hosting the poster session at SMCB-2024"],
+    ["g56", "Dr. Rajib Biswas in discussion with Prof. Biman Bagchi at SMCB-2024"],
     ["g22", ""], ["g23", ""], ["g24", ""], ["g25", ""], ["g26", ""] ] },
   { title: "Albin's synopsis", where: "IIT Tirupati", when: "August 2024", photos: [
     ["g27", "Synopsis done!"],
