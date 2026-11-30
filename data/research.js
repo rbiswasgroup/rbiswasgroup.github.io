@@ -63,5 +63,7 @@ window.FUNDING = [
 window.COMPUTING = [
   { name: "Phoenix", what: "The group's own HPC cluster" },
   { name: "Lotus", what: "Institute HPC facility, IIT Tirupati" },
-  { name: "PARAM Seva", what: "National Supercomputing Mission facility at IIT Hyderabad" }
+  { name: "PARAM Seva", what: "National Supercomputing Mission facility at IIT Hyderabad" },
+  { name: "PARAM Rudra", what: "National Supercomputing Mission facility at C-DAC Bangalore" },
+  { name: "PARAM Shakti", what: "National Supercomputing Mission facility at IIT Madras" }
 ];

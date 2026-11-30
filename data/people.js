@@ -84,7 +84,7 @@ window.MEMBERS = [
    Until the file exists, initials are shown. */
 window.ALUMNI = [
   { name: "Harshal Chavan", photo: "", role: "Intern (BS-MS, IISER Thiruvananthapuram)", year: 2026, work: "", now: "" },
-  { name: "Dr. Albin Joy", photo: "assets/img/people/albin.webp", role: "Ph.D.", year: 2025, work: "Thermal stability and anti-cancer activity of azurin", now: "Seeking a postdoctoral position" },
+  { name: "Dr. Albin Joy", photo: "assets/img/people/albin.webp", role: "Ph.D.", year: 2025, work: "Thermal stability and anti-cancer activity of azurin", now: "Postdoctoral Fellow, IIT Madras" },
   { name: "Rahul Katariya", photo: "assets/img/people/rahul.webp", role: "M.Sc., IIT Tirupati", year: 2025, work: "Calixarene nanostructures for water desalination", now: "" },
   { name: "Yash Kirti", photo: "assets/img/people/yash.webp", role: "M.Sc., IIT Tirupati", year: 2025, work: "Kosmotropic effect of TMAO under extreme conditions", now: "" },
   { name: "Kannan I. B.", photo: "assets/img/people/kannan.webp", role: "Intern (I.M.Sc., Central University of Tamil Nadu)", year: 2025, work: "", now: "" },
@@ -92,7 +92,7 @@ window.ALUMNI = [
   { name: "Atulya Menon", photo: "assets/img/people/atulya.webp", role: "M.Sc., Jyoti Nivas College, Bengaluru", year: 2024, work: "Molecular dynamics of the blue copper protein azurin", now: "" },
   { name: "Arnab Sadhukhan", photo: "assets/img/people/arnab.webp", role: "M.Sc., IIT Tirupati", year: 2024, work: "Water desalination through PA[5]", now: "" },
   { name: "Preeti", photo: "assets/img/people/preeti.webp", role: "M.Sc., IIT Tirupati", year: 2024, work: "Structure and stability of rubredoxin", now: "Ph.D. student, IIT Delhi" },
-  { name: "Dr. K. Devendra Reddy", photo: "assets/img/people/devendra.webp", role: "Ph.D.", year: 2023, work: "Hydrophobic and amphiphilic solutes in water", now: "Postdoctoral Fellow, Texas Tech University" },
+  { name: "Dr. K. Devendra Reddy", photo: "assets/img/people/devendra.webp", role: "Ph.D.", year: 2023, work: "Hydrophobic and amphiphilic solutes in water", now: "Postdoctoral Fellow, IIT Madras" },
   { name: "Suman Adhikary", photo: "assets/img/people/suman.webp", role: "M.Sc., IIT Tirupati", year: 2023, work: "Artificial water channels for desalination", now: "Ph.D. student, Syracuse University" },
   { name: "Rudhiranjan Sahoo", photo: "assets/img/people/rudhiranjan.webp", role: "Intern (BS-MS, NISER Bhubaneswar)", year: 2023, work: "", now: "" },
   { name: "Sampriti Mukherjee", photo: "assets/img/people/sampriti.webp", role: "Intern (BS-MS, IISER Berhampur; SERB SSR)", year: 2023, work: "", now: "" },
