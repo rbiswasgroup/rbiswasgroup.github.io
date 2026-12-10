@@ -539,6 +539,8 @@ a:hover { color: var(--accent-ink); }
 [data-t="milestone"] { --c: #7c4dff; --w: #efe9ff; }
 [data-theme="dark"] [data-t="milestone"] { --c: #b69cff; --w: #2a1f55; }
 [data-t="software"] { --c: var(--green); --w: var(--green-wash); }
+[data-t="talk"] { --c: #d0457a; --w: #fde8f0; }
+[data-theme="dark"] [data-t="talk"] { --c: #f58ab3; --w: #4a1a2e; }
 .highlights { gap: .85rem; background: none; border: 0; border-radius: 0; overflow: visible; }
 .highlights li { border: 1px solid var(--rule); border-radius: var(--radius); box-shadow: var(--shadow); border-left: 4px solid var(--c, var(--accent)); grid-template-columns: 2.6rem 1fr; }
 .highlights .glyph { width: 2.6rem; height: 2.6rem; background: var(--w); color: var(--c); }

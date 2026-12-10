@@ -9,6 +9,10 @@ window.ALBUMS = [
     ["group-2026", "The group, November 2026"],
     ["h-group-current", "The group with Dr. Rajib Biswas"],
     ["h-group-sign", "The group at the IIT Tirupati sign"] ] },
+  { title: "Guest lecture at Annamacharya University", where: "Annamacharya University, Rajampet", when: "1 December 2026", photos: [
+    ["au-lecture", "Dr. Rajib Biswas delivering the guest lecture “Molecular Modelling and its Applications”"],
+    ["au-felicitation", "Felicitation by the Department of Humanities and Sciences"],
+    ["au-banner", "With faculty members of Annamacharya University"] ] },
   { title: "Frontiers in Computing in Chemistry 2026", where: "IISER Thiruvananthapuram", when: "2026", photos: [
     ["g00", ""] ] },
   { title: "MTCS-2026", where: "IIT Tirupati", when: "2026", photos: [
