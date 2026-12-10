@@ -1,11 +1,12 @@
 /* ==========================================================================
    NEWS AND ACHIEVEMENTS
    - Newest first. Copy a line to the top to add an item.
-   - type: award | paper | grant | people | milestone | software
+   - type: award | paper | grant | people | milestone | software | talk
    - highlight: true puts the item in "Recent achievements" on the home page.
    - link is optional.
    ========================================================================== */
 window.NEWS = [
+  { year: 2026, type: "talk", highlight: true, text: "Rajib Biswas delivers a guest lecture, “Molecular Modelling and its Applications”, at the Department of Humanities and Sciences, Annamacharya University, Rajampet (1 December 2026).", link: "gallery.html" },
   { year: 2026, type: "software", highlight: true, logo: "assets/img/resrijan", text: "ReSrijan is released on GitHub. It turns published scientific figures back into data and redraws them in journal style.", link: "https://github.com/rbiswasgroup/resrijan" },
   { year: 2026, type: "award", highlight: true, text: "Hemahasan wins the Wiley best poster award at MTCS-2026." },
   { year: 2026, type: "paper", text: "Pankaj's work on urea aggregation and force-field validation is published in The Journal of Chemical Physics.", link: "https://doi.org/10.1063/5.0311674" },
