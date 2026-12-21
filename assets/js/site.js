@@ -201,9 +201,11 @@
   function pubHTML(p, n) {
     var ref = p.type === "preprint"
       ? "<i>arXiv</i>:" + esc(p.volume)
-      : "<i>" + esc(p.journal) + "</i> " + esc(p.volume) + (p.pages ? ", " + esc(p.pages) : "") + " (" + p.year + ")";
+      : p.status
+        ? "<i>" + esc(p.journal) + "</i> (" + esc(p.status) + ")"
+        : "<i>" + esc(p.journal) + "</i> " + esc(p.volume) + (p.pages ? ", " + esc(p.pages) : "") + " (" + p.year + ")";
     return '<li class="pub">' + (n != null ? '<span class="n">' + n + "</span>" : "") + "<div>" +
-      '<a class="t" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.title) + "</a>" +
+      (p.url ? '<a class="t" href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.title) + "</a>" : '<span class="t">' + esc(p.title) + "</span>") +
       (p.type === "preprint" ? '<span class="tag">Preprint</span>' : "") +
       '<div class="a">' + authors(p.authors) + '</div><div class="j">' + ref + "</div>" +
       (p.note ? '<span class="note">' + esc(p.note) + "</span>" : "") + "</div></li>";

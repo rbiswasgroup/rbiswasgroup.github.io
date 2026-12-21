@@ -4,11 +4,23 @@
    - areas: spectroscopy | batteries | metalloproteins | peptides |
             desalination | interfaces | ai | theory
    - type: omit for journal articles; use "preprint" for arXiv/ChemRxiv.
+   - Accepted, not yet out: set "status": "Accepted" instead of volume/pages;
+     url may be left out until the DOI is live.
    - Group members are underlined automatically (see GROUP_AUTHORS).
    ========================================================================== */
 window.GROUP_AUTHORS = ["R. Biswas", "P. Adhikary", "K. D. Reddy", "A. Joy", "K. Hemahasan Sai", "H. S. Konda"];
 
 window.PUBLICATIONS = [
+  {
+    "year": 2026,
+    "authors": "H. S. Konda, P. Adhikary, R. Biswas",
+    "title": "Symmetry and Proximity Over Composition Dictate Water Transport through Functionalized Graphene Nanopores",
+    "journal": "ChemPhysChem",
+    "status": "Accepted",
+    "areas": [
+      "desalination"
+    ]
+  },
   {
     "year": 2026,
     "authors": "P. Adhikary, R. Biswas",
