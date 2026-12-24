@@ -13,6 +13,14 @@ window.GROUP_AUTHORS = ["R. Biswas", "P. Adhikary", "K. D. Reddy", "A. Joy", "K.
 window.PUBLICATIONS = [
   {
     "year": 2026,
+    "authors": "K. Gogoi, P. Adhikary, P. K. Matsa, G. Allada, R. Biswas, S. Chakraborty",
+    "title": "A Redox-Active [2]rotaxane Featuring Viologen Stoppers",
+    "journal": "RSC Advances",
+    "status": "Accepted",
+    "areas": []
+  },
+  {
+    "year": 2026,
     "authors": "H. S. Konda, P. Adhikary, R. Biswas",
     "title": "Symmetry and Proximity Over Composition Dictate Water Transport through Functionalized Graphene Nanopores",
     "journal": "ChemPhysChem",
