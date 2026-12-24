@@ -357,6 +357,7 @@ td .now { color: var(--accent-ink); }
 .collabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
 .collab { display: grid; grid-template-columns: 3.5rem 1fr; gap: .9rem; align-items: start; text-decoration: none; color: inherit; }
 .collab img { width: 3.5rem; height: 3.5rem; border-radius: 50%; object-fit: cover; }
+.collab .ini { width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--accent-wash); display: grid; place-items: center; font-family: var(--serif); color: var(--accent-ink); font-size: 1.15rem; }
 .collab h4 { font-size: 1.1rem; font-weight: 500; }
 .collab:hover h4 { color: var(--accent-ink); text-decoration: underline; }
 .collab p { margin: .15rem 0 0; font-size: .9rem; color: var(--muted); line-height: 1.4; }
