@@ -6,6 +6,7 @@
    - link is optional.
    ========================================================================== */
 window.NEWS = [
+  { year: 2026, type: "paper", text: "“A Redox-Active [2]rotaxane Featuring Viologen Stoppers”, a collaborative work with Dr. Sourav Chakraborty's group at IIT Tirupati, is accepted in RSC Advances. Authors: Kongki Gogoi, Pankaj Adhikary, Pavan Kumar Matsa, Gowtami Allada, Rajib Biswas and Sourav Chakraborty." },
   { year: 2026, type: "paper", highlight: true, text: "Congratulations to Hemahasan on his first publication! His work with Pankaj on how symmetry and proximity, rather than composition, control water transport through functionalized graphene nanopores is accepted in ChemPhysChem.", link: "publications.html" },
   { year: 2026, type: "talk", highlight: true, text: "Rajib Biswas delivers a guest lecture, “Molecular Modelling and its Applications”, at the Department of Humanities and Sciences, Annamacharya University, Rajampet (1 December 2026).", link: "gallery.html" },
   { year: 2026, type: "software", highlight: true, logo: "assets/img/resrijan", text: "ReSrijan is released on GitHub. It turns published scientific figures back into data and redraws them in journal style.", link: "https://github.com/rbiswasgroup/resrijan" },

@@ -322,7 +322,7 @@
   };
   R["collaborators"] = function (el) {
     el.innerHTML = '<div class="collabs">' + (window.COLLABORATORS || []).map(function (c) {
-      return '<a class="collab" href="' + esc(c.url) + '" target="_blank" rel="noopener"><img src="' + c.photo + '" alt="" loading="lazy"><div><h4>' + esc(c.name) + "</h4><p>" + esc(c.field) + "<br>" + esc(c.where) + "</p></div></a>";
+      return '<a class="collab" href="' + esc(c.url) + '" target="_blank" rel="noopener">' + (c.photo ? '<img src="' + c.photo + '" alt="" loading="lazy">' : '<span class="ini" aria-hidden="true">' + esc(initials(c.name)) + "</span>") + '<div><h4>' + esc(c.name) + "</h4><p>" + esc(c.field) + "<br>" + esc(c.where) + "</p></div></a>";
     }).join("") + "</div>";
   };
 
