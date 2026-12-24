@@ -110,6 +110,6 @@ window.COLLABORATORS = [
   { name: "Anand Srivastava", where: "Molecular Biophysics Unit, Indian Institute of Science, Bengaluru", field: "Computational biophysics", photo: "assets/img/people/anand-srivastava.webp", url: "https://sites.google.com/view/srivastavalab" },
   { name: "Anup Ghosh", where: "Department of Chemical Sciences, Bose Institute, Kolkata", field: "Ultrafast infrared spectroscopy", photo: "assets/img/people/anup-ghosh.webp", url: "http://jcbose.ac.in/faculty-details/anup-ghosh" },
   { name: "Sayan Bagchi", where: "Physical and Materials Chemistry Division, CSIR-National Chemical Laboratory, Pune", field: "2D IR spectroscopy of complex electrolytes", photo: "assets/img/people/sayan-bagchi.webp", url: "http://academic.ncl.res.in/s.bagchi" },
-  { name: "Sourav Chakraborty", where: "Department of Chemistry, Indian Institute of Technology Tirupati", field: "Supramolecular chemistry and mechanically interlocked molecules", photo: "", url: "https://souravchakrabortylab.netlify.app" }
+  { name: "Sourav Chakraborty", where: "Department of Chemistry, Indian Institute of Technology Tirupati", field: "Supramolecular chemistry and mechanically interlocked molecules", photo: "assets/img/people/sourav-chakraborty.webp", url: "https://souravchakrabortylab.netlify.app" }
 ];
 
