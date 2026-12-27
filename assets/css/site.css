@@ -738,3 +738,46 @@ a:hover { color: var(--accent-ink); }
 .member .uid { margin: .55rem 0 0; font-size: .9rem; color: var(--ink-2); letter-spacing: .02em; font-variant-numeric: tabular-nums; }
 .tools li.pref a { font-weight: 700; color: var(--accent-ink); }
 .tools li.pref .pref-tag { display: inline-block; margin-left: .5rem; padding: .05rem .55rem; border-radius: 999px; font-size: .78rem; font-weight: 600; color: var(--coral); background: color-mix(in srgb, var(--coral) 12%, transparent); border: 1px solid color-mix(in srgb, var(--coral) 35%, transparent); vertical-align: .08em; }
+
+/* ---------- Year in review (home and gallery) ---------- */
+.yr-section { padding-block: clamp(2.25rem, 5vw, 4rem); }
+.yr { background: var(--surface); border: 1px solid var(--rule); border-radius: 22px; overflow: hidden; box-shadow: var(--shadow); }
+.yr header { background: var(--hero-bg); padding: clamp(1.5rem, 4vw, 2.75rem); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1rem clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.yr-year { font-family: var(--serif); font-size: clamp(4rem, 2rem + 8vw, 8.5rem); line-height: .85; letter-spacing: -.04em; font-variant-numeric: lining-nums; color: #8fe9ff; }
+.yr h2 { color: #fff; font-size: clamp(1.7rem, 1.3rem + 1.5vw, 2.4rem); text-wrap: balance; }
+.yr header p { margin: .8rem 0 0; color: rgba(232, 240, 255, .88); font-size: 1.1rem; max-width: 42rem; }
+.yr-body { padding: clamp(1.5rem, 4vw, 2.75rem); }
+.yr h3 { font-size: 1.35rem; font-weight: 500; }
+.yr .glyph { flex: none; width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--w); color: var(--c); }
+.yr .glyph svg { width: 20px; height: 20px; }
+.yr ul { list-style: none; margin: 0; padding: 0; }
+.yr-done { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 4rem); }
+.yr-done h3 { display: flex; align-items: center; gap: .9rem; }
+.yr-papers { padding-left: 3.5rem !important; }
+.yr-papers li { padding-top: .7rem; color: var(--muted); }
+.yr-papers i { font-weight: 600; }
+.yr-papers li > i { color: var(--ink); }
+.yr-papers span, .yr-items div span { display: block; color: var(--ink-2); line-height: 1.4; }
+.yr-items { display: grid; gap: 1.25rem; align-content: start; }
+.yr-items li { display: flex; gap: .9rem; align-items: flex-start; }
+.yr-items b { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; line-height: 1.3; }
+.yr-people { margin-top: 2.25rem; padding-top: 2rem; border-top: 1px solid var(--rule); display: grid; gap: 2rem; }
+.yr-people h3 { margin-bottom: 1.1rem; }
+.yr-people img, .yr-people .ini { width: 4rem; height: 4rem; flex: none; border-radius: 50%; object-fit: cover; background: var(--accent-wash); }
+.yr-people .ini { display: grid; place-items: center; font-family: var(--serif); font-size: 1.3rem; color: var(--accent); }
+.yr-faces { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: 1.1rem .6rem; }
+.yr-faces li { display: flex; flex-direction: column; align-items: center; gap: .5rem; text-align: center; }
+.yr-faces b { display: block; font-size: .92rem; font-weight: 600; line-height: 1.25; }
+.yr-notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2rem; }
+.is-collab .yr-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.yr-notes li { display: flex; gap: 1rem; align-items: flex-start; }
+.yr-notes p { margin: .1rem 0 0; color: var(--ink-2); font-size: 1rem; line-height: 1.45; }
+.yr-co { margin: 1.75rem 0 0; color: var(--muted); max-width: 50rem; }
+.yr footer { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+.yr footer p { margin: 0; font-family: var(--serif); font-style: italic; font-size: clamp(1.25rem, 1.1rem + .6vw, 1.55rem); line-height: 1.35; }
+@media (max-width: 960px) { .yr-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .yr header, .yr-done, .yr-notes, .is-collab .yr-notes { grid-template-columns: minmax(0, 1fr); }
+  .yr-faces { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1100px) { .yr-faces { grid-template-columns: repeat(9, minmax(0, 1fr)); } }

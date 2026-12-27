@@ -32,6 +32,7 @@ commit, and the site updates.
 | News and recent achievements (`highlight: true` puts an item on the home page) | `data/news.js` |
 | Current members, alumni, collaborators, PI profile | `data/people.js` |
 | Photo gallery albums | `data/gallery.js` |
+| Year-in-review card on the home and gallery pages | `data/year.js` |
 | Journal articles, preprints, theses | `data/publications.js` |
 | Research areas, funding, computing resources | `data/research.js` |
 | Software, books, tutorials, courses, useful tools | `data/resources.js` |

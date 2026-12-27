@@ -489,6 +489,39 @@
   };
 
   /* ---------- home page extras ---------- */
+  /* ---------- year in review ----------
+     data-render="year-review" shows the summary and faces;
+     add data-full to show the note for each person as well. */
+  R["year-review"] = function (el) {
+    var Y = window.YEAR_REVIEW, full = el.hasAttribute("data-full");
+    if (!Y) { (el.closest("section") || el).remove(); $all('a[href="#year-review"]').forEach(function (a) { a.remove(); }); return; }
+    var known = (window.MEMBERS || []).concat(window.COLLABORATORS || [], window.ALUMNI || []);
+    function face(p) {
+      var k = known.filter(function (x) { return x.name === p.name; })[0];
+      return k && k.photo
+        ? '<img src="' + esc(k.photo) + '" alt="" width="480" height="480" loading="lazy" decoding="async">'
+        : '<span class="ini" aria-hidden="true">' + esc(initials(p.name)) + "</span>";
+    }
+    function group(title, list, cls) {
+      return '<div class="yr-group ' + cls + '"><h3>' + title + '</h3><ul class="' + (full ? "yr-notes" : "yr-faces") + '">' + list.map(function (p) {
+        return "<li>" + face(p) + "<div><b>" + esc(p.name) + "</b>" + (full ? "<p>" + esc(p.note) + "</p>" : "") + "</div></li>";
+      }).join("") + "</ul></div>";
+    }
+    function link(url, html) { return url ? '<a href="' + esc(url) + '"' + ext(url) + ">" + html + "</a>" : html; }
+    el.innerHTML = '<article class="yr" aria-labelledby="yr-title"><header><span class="yr-year" aria-hidden="true">' + Y.year + "</span><div>" +
+      '<h2 id="yr-title">' + esc(Y.title) + "</h2><p>" + esc(Y.message) + "</p></div></header>" +
+      '<div class="yr-body"><div class="yr-done"><div data-t="paper"><h3><span class="glyph" aria-hidden="true">' + ICON.paper + "</span>" + esc(Y.papersTitle) + '</h3><ul class="yr-papers">' +
+      Y.papers.map(function (p) {
+        return "<li>" + link(p.url, "<i>" + esc(p.journal) + "</i>") + (p.state ? " (" + esc(p.state) + ")" : "") + "<span>" + esc(p.about) + "</span></li>";
+      }).join("") + '</ul></div><ul class="yr-items">' +
+      Y.done.map(function (d) {
+        return '<li data-t="' + d.type + '"><span class="glyph" aria-hidden="true">' + (ICON[d.type] || ICON.milestone) + "</span><div><b>" + link(d.url, esc(d.title)) + "</b><span>" + esc(d.text) + "</span></div></li>";
+      }).join("") + "</ul></div>" +
+      '<div class="yr-people">' + group("The group", Y.people, "is-group") + group("Our collaborators", Y.collaborators, "is-collab") + "</div>" +
+      (full ? '<p class="yr-co">' + esc(Y.coauthors) + "</p>" : "") +
+      '<footer><p>' + esc(Y.next) + "</p>" + (full ? "" : '<a class="btn btn-ghost" href="gallery.html#year-review">What each person did</a>') + "</footer></div></article>";
+  };
+
   R["stats"] = function (el) {
     var years = new Date().getFullYear() - 2017;
     var items = [
